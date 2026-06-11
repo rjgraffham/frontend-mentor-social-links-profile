@@ -14,6 +14,7 @@
   /* functional variables */
   --clr-accent: var(--clr-green);
   --clr-background: var(--clr-grey-900);
+  --clr-text: var(--clr-white);
   --clr-card: var(--clr-grey-800);
   --clr-btn-inactive: var(--clr-grey-700);
   --clr-btn-text-inactive: var(--clr-white);
@@ -23,4 +24,22 @@
   --font-btn: var(--font-inter-14-bold);
   --font-subtitle: var(--font-inter-14-bold);
   --font-title: var(--font-inter-24-semibold);
+}
+
+body {
+  font: var(--font-body);
+  background: var(--clr-background);
+  color: var(--clr-text);
+  display: grid;
+  grid-template-rows: 1.5rem auto 1.5rem;
+}
+
+social-card {
+  grid-row: 2;
+  place-self: center;
+}
+
+.attribution {
+  grid-row: 3;
+  place-self: end center;
 }

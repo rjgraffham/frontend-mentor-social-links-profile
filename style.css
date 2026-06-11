@@ -30,6 +30,12 @@
   --font-title: var(--font-inter-24-semibold);
 }
 
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
 html {
   font: var(--font-base);
   background: var(--clr-background);
@@ -37,6 +43,7 @@ html {
 }
 
 body {
+  min-height: 100dvh;
   display: grid;
   grid-template-rows: 1.5rem auto 1.5rem;
 }
@@ -54,4 +61,5 @@ social-card {
 .attribution {
   grid-row: 3;
   place-self: end center;
+  padding: 0.5rem;
 }

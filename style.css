@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  /* base variables */
+  --clr-green: hsl(75deg 94% 57%);
+  --clr-white: hsl(0deg 0% 100%);
+  --clr-grey-700: hsl(0deg 0% 20%);
+  --clr-grey-800: hsl(0deg 0% 12%);
+  --clr-grey-900: hsl(0deg 0% 8%);
+  --font-inter-14-regular: 400 14px/1.5 "Inter", sans-serif;
+  --font-inter-14-bold: 700 14px/1.5 "Inter", sans-serif;
+  --font-inter-24-semibold: 600 24px/1.5 "Inter", sans-serif;
+
+  /* functional variables */
+  --clr-accent: var(--clr-green);
+  --clr-background: var(--clr-grey-900);
+  --clr-card: var(--clr-grey-800);
+  --clr-btn-inactive: var(--clr-grey-700);
+  --clr-btn-text-inactive: var(--clr-white);
+  --clr-btn-active: var(--clr-accent);
+  --clr-btn-text-active: var(--clr-grey-900);
+  --font-body: var(--font-inter-14-regular);
+  --font-btn: var(--font-inter-14-bold);
+  --font-subtitle: var(--font-inter-14-bold);
+  --font-title: var(--font-inter-24-semibold);
+}

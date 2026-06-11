@@ -1,5 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 
+* {
+  box-sizing: border-box;
+}
+
 :root {
   /* base variables */
   --clr-green: hsl(75deg 94% 57%);
@@ -40,6 +44,11 @@ body {
 social-card {
   grid-row: 2;
   place-self: center;
+
+  * {
+    margin: 0;
+    padding: 0;
+  }
 }
 
 .attribution {

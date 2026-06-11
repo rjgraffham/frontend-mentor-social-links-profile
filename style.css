@@ -62,7 +62,7 @@ body {
   grid-template-rows: 2rem auto 2rem;
 }
 
-social-card {
+.social-card {
   grid-row: 2;
   place-self: center;
   background: var(--clr-card);
@@ -85,7 +85,7 @@ social-card {
     border-radius: var(--avatar-radius);
   }
 
-  header {
+  front-matter {
     display: flex;
     flex-direction: column;
     gap: var(--inner-gaps);

@@ -11,9 +11,9 @@
   --clr-grey-700: hsl(0deg 0% 20%);
   --clr-grey-800: hsl(0deg 0% 12%);
   --clr-grey-900: hsl(0deg 0% 8%);
-  --font-inter-14-regular: 400 14px/1.5 "Inter", sans-serif;
-  --font-inter-14-bold: 700 14px/1.5 "Inter", sans-serif;
-  --font-inter-24-semibold: 600 24px/1.5 "Inter", sans-serif;
+  --font-inter-14-regular: 400 14px "Inter", sans-serif;
+  --font-inter-14-bold: 700 14px "Inter", sans-serif;
+  --font-inter-24-semibold: 600 24px "Inter", sans-serif;
 
   /* functional variables */
   --clr-accent: var(--clr-green);
@@ -28,6 +28,9 @@
   --font-btn: var(--font-inter-14-bold);
   --font-subtitle: var(--font-inter-14-bold);
   --font-title: var(--font-inter-24-semibold);
+  --card-width: 28rem;
+  --avatar-size: 6rem;
+  --avatar-radius: 3rem;
 }
 
 html,
@@ -51,10 +54,52 @@ body {
 social-card {
   grid-row: 2;
   place-self: center;
+  background: var(--clr-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: var(--card-width);
+  padding: 3rem;
+  gap: 2rem;
 
   * {
     margin: 0;
     padding: 0;
+  }
+
+  img {
+    width: var(--avatar-size);
+    border-radius: var(--avatar-radius);
+  }
+
+  h1 {
+    font: var(--font-title);
+  }
+
+  h2 {
+    font: var(--font-subtitle);
+    color: var(--clr-accent);
+  }
+
+  nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    a {
+      background: var(--clr-btn-inactive);
+      color: var(--clr-btn-text-inactive);
+      font: var(--font-btn);
+      text-decoration: none;
+      text-align: center;
+
+      &:hover,
+      &:focus {
+        background: var(--clr-btn-active);
+        color: var(--clr-btn-text-active);
+      }
+    }
   }
 }
 

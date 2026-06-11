@@ -20,16 +20,19 @@
   --clr-btn-text-inactive: var(--clr-white);
   --clr-btn-active: var(--clr-accent);
   --clr-btn-text-active: var(--clr-grey-900);
-  --font-body: var(--font-inter-14-regular);
+  --font-base: var(--font-inter-14-regular);
   --font-btn: var(--font-inter-14-bold);
   --font-subtitle: var(--font-inter-14-bold);
   --font-title: var(--font-inter-24-semibold);
 }
 
-body {
-  font: var(--font-body);
+html {
+  font: var(--font-base);
   background: var(--clr-background);
   color: var(--clr-text);
+}
+
+body {
   display: grid;
   grid-template-rows: 1.5rem auto 1.5rem;
 }

@@ -11,9 +11,9 @@
   --clr-grey-700: hsl(0deg 0% 20%);
   --clr-grey-800: hsl(0deg 0% 12%);
   --clr-grey-900: hsl(0deg 0% 8%);
-  --font-inter-14-regular: 400 14px "Inter", sans-serif;
-  --font-inter-14-bold: 700 14px "Inter", sans-serif;
-  --font-inter-24-semibold: 600 24px "Inter", sans-serif;
+  --font-inter-14-regular: 400 14px/1 "Inter", sans-serif;
+  --font-inter-14-bold: 700 14px/1 "Inter", sans-serif;
+  --font-inter-24-semibold: 600 24px/1 "Inter", sans-serif;
 
   /* functional variables */
   --clr-accent: var(--clr-green);
@@ -29,8 +29,14 @@
   --font-subtitle: var(--font-inter-14-bold);
   --font-title: var(--font-inter-24-semibold);
   --card-width: 28rem;
+  --card-radius: 1rem;
+  --card-padding: 3rem;
+  --btn-radius: 0.5rem;
+  --btn-padding: 1.15rem;
   --avatar-size: 6rem;
   --avatar-radius: 3rem;
+  --section-gaps: 2.25rem;
+  --inner-gaps: 1.15rem;
 }
 
 html,
@@ -59,8 +65,9 @@ social-card {
   flex-direction: column;
   align-items: center;
   width: var(--card-width);
-  padding: 3rem;
-  gap: 2rem;
+  padding: var(--card-padding);
+  gap: var(--section-gaps);
+  border-radius: var(--card-radius);
 
   * {
     margin: 0;
@@ -70,6 +77,12 @@ social-card {
   img {
     width: var(--avatar-size);
     border-radius: var(--avatar-radius);
+  }
+
+  header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--inner-gaps);
   }
 
   h1 {
@@ -85,7 +98,7 @@ social-card {
     width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: var(--inner-gaps);
 
     a {
       background: var(--clr-btn-inactive);
@@ -93,6 +106,8 @@ social-card {
       font: var(--font-btn);
       text-decoration: none;
       text-align: center;
+      padding: var(--btn-padding);
+      border-radius: var(--btn-radius);
 
       &:hover,
       &:focus {

@@ -38,6 +38,10 @@
   --avatar-radius: 3rem;
   --section-gaps: 2.25rem;
   --inner-gaps: 1.15rem;
+
+  @media screen and (width < 768px) {
+    --card-padding: 2rem;
+  }
 }
 
 html,

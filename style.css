@@ -28,7 +28,8 @@
   --font-btn: var(--font-inter-14-bold);
   --font-subtitle: var(--font-inter-14-bold);
   --font-title: var(--font-inter-24-semibold);
-  --card-width: 28rem;
+  --card-width: calc(100dvw - 4rem);
+  --card-max-width: 28rem;
   --card-radius: 1rem;
   --card-padding: 3rem;
   --btn-radius: 0.5rem;
@@ -54,7 +55,7 @@ html {
 body {
   min-height: 100dvh;
   display: grid;
-  grid-template-rows: 1.5rem auto 1.5rem;
+  grid-template-rows: 2rem auto 2rem;
 }
 
 social-card {
@@ -65,6 +66,7 @@ social-card {
   flex-direction: column;
   align-items: center;
   width: var(--card-width);
+  max-width: var(--card-max-width);
   padding: var(--card-padding);
   gap: var(--section-gaps);
   border-radius: var(--card-radius);

@@ -126,6 +126,5 @@ social-card {
 
 .attribution {
   grid-row: 3;
-  place-self: end center;
-  padding: 0.5rem;
+  place-self: center;
 }
